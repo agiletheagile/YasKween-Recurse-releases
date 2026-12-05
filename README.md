@@ -43,3 +43,13 @@ The executables are currently unsigned, so Windows SmartScreen may display a war
 ## Feedback
 
 Bug reports and suggestions are welcome through the Issues section of this repository.
+
+## Windows 11 context menu
+
+YasKween Recurse uses the classic Windows Explorer context menu.
+
+You can access it by right-clicking a folder and selecting **Show more options**, or by holding **Shift** while right-clicking.
+
+If you prefer to permanently restore the classic context menu, see this [optional configuration guide](https://pureinfotech.com/bring-back-classic-context-menu-windows-11/).
+
+Restoring the classic menu is entirely optional. Recurse does not modify your global context-menu preferences.
