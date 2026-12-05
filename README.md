@@ -40,9 +40,7 @@ Reports may contain sensitive filenames, directory paths and media metadata. Rev
 
 The executables are currently unsigned, so Windows SmartScreen may display a warning. SHA-256 checksums are supplied with each release.
 
-## Feedback
-
-Bug reports and suggestions are welcome through the Issues section of this repository.
+This is a personal utility shared freely for anyone who finds it useful. No active support or maintenance is guaranteed.
 
 ## Windows 11 context menu
 
